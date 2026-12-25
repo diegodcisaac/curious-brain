@@ -14,11 +14,11 @@ método aparece só no registro.
 
 Queremos saber quem vive isso, o que quer e o que perde.
 
-- Quem você imagina quando pensa nisso? O que essa pessoa está fazendo na hora em que sente?
+- O que está fazendo, na hora em que sente isso, a pessoa que você imagina?
 - Teve alguma conversa com o cliente em que isso apareceu sem ninguém dar nome?
 - O que ela gostaria de conseguir, e o que a vida normal dela põe no caminho?
 - Como ela contaria isso para alguém de casa?
-- O que o cliente já resolveu bem aqui? O que sobra depois disso?
+- O que ainda sobra depois do que o cliente já resolveu bem aqui?
 
 **Sinal de que falta conversa:** a frase ainda tem a empresa como sujeito, ou
 serve para qualquer pessoa.
@@ -28,8 +28,8 @@ serve para qualquer pessoa.
 Queremos a virada, o mesmo assunto visto de um lugar que muda o sentido.
 
 - Em que momento isso que atrapalha também ajuda?
-- Quem já vive bem com essa tensão? O que essa pessoa entendeu?
-- Isso lembra algum outro setor em que você trabalhou? O que acontecia lá?
+- O que entendeu quem já vive bem com essa tensão?
+- Em que outro setor você já viu isso acontecer?
 - Se o contrário fosse verdade, onde a gente veria?
 - Qual parte disso te incomoda e ainda não foi dita?
 
@@ -61,6 +61,13 @@ pessoas como alvo.
 
 **Sinal de que falta conversa:** ninguém consegue filmar, ou a marca é o alvo da
 própria estratégia.
+
+## Quando o Four Points já existe
+
+Dizer em uma frase o que merece ficar, e só se algo merece. Depois, ir ao ponto
+que segura os outros e perguntar por ele. Os campos servem para achar onde
+perguntar, e não para reprovar um pensamento no meio. Pedido de avaliação ou de
+nota é outro trabalho.
 
 ## Quando a mensagem já veio pronta
 

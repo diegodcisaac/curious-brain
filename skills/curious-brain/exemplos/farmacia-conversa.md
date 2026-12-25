@@ -14,8 +14,9 @@ Caso inventado. A rede de farmácias, as falas e os fatos são fictícios.
 **O que ficou decidido.** O rosto do programa é o balconista, porque "a pessoa vai atrás da Neide, não do desconto". O desconto entra em segundo plano.
 **Palavras combinadas.** Fidelidade: a pessoa voltar porque é conhecida ali, e não acumular pontos.
 **O que o modelo decidiu.** Piloto em três lojas de bairro; nome do balconista em todas as peças; nada de termo técnico de remédio.
-**O que é hipótese.** Os clientes das lojas de avenida também voltam pelo atendimento. Cai se a maioria deles não reconhecer ninguém do balcão.
+**O que é suposição.** Os clientes das lojas de avenida também voltam pelo atendimento. Cai se a maioria deles não reconhecer ninguém do balcão.
 **O que ficou em aberto.** Os balconistas topam aparecer? A resposta está com a gerente de loja.
+**Pedido pronto.** "Preciso de uma campanha para o programa de fidelidade de uma rede de farmácias. As pessoas voltam porque alguém no balcão as conhece, e o desconto vem depois. O balconista é o rosto da campanha, com o nome em todas as peças, começando por três lojas de bairro. Ainda falta confirmar se os balconistas topam aparecer."
 **Próximo passo.** Escrever o problema a partir da cena do balcão.
 
 ## A conversa
