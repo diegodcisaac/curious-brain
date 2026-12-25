@@ -8,7 +8,7 @@
 
 ## What it does
 
-The AI reads what already exists, looks up the facts and asks what only you know. Each question comes with some context and a guess that may be wrong, so you can correct it. You leave with a summary and a ready-to-paste request to start the work.
+The AI reads what already exists, looks up the facts and asks what only you know. Each question comes with some context and a guess that may be wrong, so you can correct it. Each answer opens the next question, until nothing important is left assumed. You leave with a summary and a ready-to-paste request to start the work.
 
 It helps with social media, campaigns, brand, events, writing and business decisions. See [a short invented conversation](skills/curious-brain/exemplos/floricultura-conversa.md) (in Portuguese) or read [the skill](skills/curious-brain/SKILL.md).
 
@@ -31,4 +31,4 @@ In the Claude app, compress the `skills/curious-brain` folder and upload it. See
 
 ## Credits and license
 
-Inspired by Matt Pocock's `grill-me`. Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+The method comes from Matt Pocock's [`grill-me`](https://www.aihero.dev/skills-grill-me). Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).

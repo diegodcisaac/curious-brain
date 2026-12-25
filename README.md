@@ -8,7 +8,7 @@
 
 Quando a gente pede um trabalho à IA, costuma deixar de fora o que mais importa: a cena que viu, a palavra que evita, o incômodo que ainda não virou frase. A IA preenche esse buraco sozinha, e o erro só aparece no fim.
 
-Aqui a conversa vem antes. A IA lê o que já existe, pesquisa o que é fato e pergunta o que só você sabe. No fim, você sai com um resumo e um pedido pronto para começar o trabalho.
+Aqui a conversa vem antes. A IA lê o que já existe, pesquisa o que é fato e pergunta o que só você sabe. Cada resposta abre a próxima pergunta, até não sobrar nada importante suposto. No fim, você sai com um resumo e um pedido pronto para começar o trabalho.
 
 ## Veja funcionando
 
@@ -28,7 +28,7 @@ Copie um destes e complete com o seu assunto:
 - "Quero cuidar melhor do Instagram do meu negócio. Me ajuda a pensar:"
 - "Recebi este briefing e quero conversar antes de começar:"
 
-Responda do jeito que sair. Vale história, palpite e "não sei". Para parar, diga "chega".
+Responda do jeito que sair. Vale história, palpite e "não sei". Discorde à vontade, porque é aí que a ideia melhora. Se quiser ir mais rápido, peça as perguntas em rodada. Para parar, diga "chega".
 
 ## O que você recebe
 
@@ -41,7 +41,7 @@ Onde a IA pode gravar arquivos, a conversa também fica salva. Ela avisa onde, e
 
 ## O que ela não faz
 
-- **Não manda uma lista de perguntas.** É uma por vez, porque cada resposta muda a próxima.
+- **Não despeja uma lista de perguntas.** É uma por vez, porque cada resposta muda a próxima.
 - **Não responde por você.** Quando precisa supor, avisa.
 - **Não segura trabalho pequeno.** Para uma legenda ou um ajuste, ela faz primeiro e conversa depois.
 
@@ -73,7 +73,7 @@ Precisa do [Node.js](https://nodejs.org) 22.20 ou mais novo. O `-g` instala para
 
 ## Créditos
 
-A ideia vem da skill `grill-me`, de Matt Pocock. O que é dele e o que mudou está em [CREDITOS.md](CREDITOS.md).
+O método vem da [`grill-me`](https://www.aihero.dev/skills-grill-me), de Matt Pocock, que entrevista a pessoa até a ideia ficar clara. A curious-brain leva essa lógica para marketing e marca. O que é dele e o que mudou está em [CREDITOS.md](CREDITOS.md).
 
 ## Autor
 

@@ -71,7 +71,7 @@ casa?"
 | dizer que falta matéria e parar | arriscar uma leitura com o que há e perguntar o que ela erra |
 | pedir o que está no briefing ou nos arquivos | ler, citar e perguntar o que está por trás |
 | perguntar enquanto a busca ainda corre | esperar a busca: ela costuma responder ou mudar a pergunta |
-| lista de perguntas de uma vez | mandar a mais importante e guardar as outras no registro |
+| lista de perguntas de uma vez | mandar a que destrava mais e guardar as outras. Rodada só quando a pessoa pede |
 | listar os riscos da ideia | escolher o que mais importa e dizer como o contornaria |
 | perguntar detalhe de execução | decidir, registrar e avisar em uma linha |
 
@@ -101,4 +101,5 @@ que mudaria se for outra coisa.
 - Dava para achar isso sozinho? Então procurar.
 - A resposta muda o trabalho? Se não muda, decidir e avisar.
 - Tem contexto e uma posição?
+- Dá para responder agora, ou depende de algo que ainda está aberto?
 - É uma pergunta só, e dá vontade de responder?

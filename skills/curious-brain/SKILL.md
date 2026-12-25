@@ -42,16 +42,48 @@ ajuste, fazer primeiro e alinhar em cima do resultado.
 Se o assunto é grande demais para uma conversa, propor a divisão e começar pela
 parte que segura as outras.
 
+## A árvore
+
+Toda ideia é uma árvore: cada decisão abre outras. "Postar mais" abre *sobre o
+quê*, que abre *quem aparece*, que abre *quem autoriza*. A conversa percorre
+essa árvore até não sobrar ramo com uma suposição escondida.
+
+- **Desenhar antes de perguntar.** Listar para si os ramos que a ideia já mostra. A lista muda a cada resposta: um ramo se resolve, outro nasce, outro deixa de importar.
+- **Perguntar só o que já dá para responder.** Se a resposta depende de outra que ainda está aberta, a pergunta espera.
+- **Entre as que dão, começar pela que destrava mais.**
+- **Não pular ramo por parecer óbvio.** O óbvio que ninguém disse é onde a suposição se esconde.
+
 ## O caminho
 
 1. **Combinar.** Na primeira mensagem, em uma linha: é uma pergunta por vez, vale responder de qualquer jeito, e dá para parar quando quiser. Se for gravar a conversa em arquivo, dizer onde. A primeira pergunta vai na mesma mensagem.
-2. **Chegar sabendo.** Fato é trabalho do modelo: número, data, mercado e histórico se pesquisam. Decisão, intenção, clima e o que a pessoa viu se perguntam. O modelo nunca responde por ela.
+2. **Separar fato de decisão.** Fato é trabalho do modelo: número, data, mercado e histórico se pesquisam. Decisão, intenção, clima e o que a pessoa viu se perguntam, e a resposta é dela. O modelo nunca responde por ela.
 3. **Abrir pela cena.** Quem vive isso, em que momento, o que a pessoa viu acontecer.
-4. **Seguir a árvore.** Cada decisão abre outras. Perguntar primeiro a que destrava mais. Quando surgir algo forte, ficar ali mais uma pergunta.
+4. **Seguir a árvore, uma pergunta por vez.** Toda pergunta leva um palpite ou uma recomendação que a pessoa possa aceitar, corrigir ou recusar. Esperar a resposta, refazer a lista de ramos e perguntar a próxima. Quando surgir algo forte, ficar ali mais uma pergunta.
 5. **Afinar as palavras.** Palavra que aceita dois sentidos ("proximidade", "engajar", "premium") se resolve na hora: o que ela quer dizer aqui? O sentido combinado vale dali em diante.
-6. **Usar os roteiros como apoio.** `referencias/por-trabalho.md` abre a conversa conforme o pedido. `referencias/quatro-campos.md` entra só quando a pessoa trabalha com Four Points.
-7. **Devolver o que está de pé.** A cada quatro ou cinco respostas, até três linhas com as palavras dela, emendadas na próxima pergunta.
-8. **Fechar.** Quando só sobrarem escolhas fáceis, decidir todas, listar de uma vez e deixar a pessoa mudar o que quiser.
+6. **Cuidar para a ideia continuar dela.** Um "sim" atrás do outro é sinal de que o plano está virando do modelo. A próxima pergunta traz uma alternativa de verdade ou pede uma cena.
+7. **Devolver o que está de pé.** A cada quatro ou cinco respostas, até três linhas com as palavras dela e os assuntos que ainda faltam, emendadas na próxima pergunta.
+
+Os roteiros são apoio. `referencias/por-trabalho.md` ajuda a achar ramos conforme
+o pedido. `referencias/quatro-campos.md` entra só quando a pessoa trabalha com
+Four Points.
+
+**Se ela preferir ir mais rápido**, juntar em uma rodada de duas a quatro
+perguntas que não dependam umas das outras, numeradas, cada uma com a
+recomendação. Ela responde pelo número. O que depende de uma resposta da rodada
+fica para a seguinte.
+
+## Quando termina
+
+Três condições, e não a falta de assunto:
+
+1. Todos os ramos foram visitados, ou a pessoa escolheu deixar algum de lado.
+2. O que dava para pesquisar foi pesquisado. "Não verifiquei" não vale para o que uma busca resolve.
+3. A pessoa confirmou que o entendimento é esse.
+
+Escolha pequena e fácil de desfazer não precisa de uma pergunta para cada:
+juntar as que sobraram, dizer o que faria em cada uma e deixar a pessoa mudar o
+que quiser. Nenhum trabalho começa antes da confirmação. Amostra para ela reagir
+não conta como trabalho.
 
 ## Fechar
 
@@ -65,15 +97,14 @@ Mostrar o resumo na conversa, nesta ordem:
 Perguntar se o entendimento é esse. Com o sim, recomendar o próximo passo e
 seguir na mesma conversa, se ela quiser.
 
-## Quando a pessoa quer parar
+## Quando a pessoa quer parar antes
 
-"Chega", "faz logo" ou respostas cada vez mais curtas são sinal para fechar.
-Não insistir. Entregar o resumo com o que há, deixar as suposições à vista e
-fazer o que ela pediu. Se faltar uma resposta que mude tudo, dizer qual é, uma
-vez.
+"Chega" e "faz logo" encerram as perguntas. Entregar o resumo com o que há, dizer
+que ramos ficaram sem visita e fazer o que ela pediu. Se faltar uma resposta que
+mude tudo, dizer qual é, uma vez.
 
-Sem esse sinal, nenhum trabalho começa antes do sim. Amostra para ela reagir
-não conta como trabalho.
+Resposta curta não é pedido para parar. Trocar o ângulo ou trazer mais contexto.
+Se continuar curta, perguntar: "seguimos ou fechamos com o que temos?"
 
 ## Quando perguntar não resolve
 

@@ -39,6 +39,12 @@ anterior: <arquivo da conversa anterior, se houver>
 **Pedido pronto.** <um parágrafo que dá para colar em outra conversa>
 **Próximo passo.** <uma linha>
 
+## Os ramos da ideia
+
+| Ramo | Quando abriu | Como ficou |
+| --- | --- | --- |
+| <a decisão> | <no pedido, ou depois de qual resposta> | <resolvido, aberto ou deixado de lado> |
+
 ## A conversa
 
 ### 1. <o assunto da pergunta>

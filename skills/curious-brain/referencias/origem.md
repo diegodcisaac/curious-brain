@@ -4,7 +4,11 @@ A curious-brain parte da skill `grill-me`, de Matt Pocock, que faz o agente
 entrevistar a pessoa antes de planejar um software
 ([mattpocock/skills](https://github.com/mattpocock/skills), licença MIT).
 
-A pesquisa foi feita em 2026-12-23, em vídeos e textos dele. As ideias estão em
+A página da skill está em [aihero.dev/skills-grill-me](https://www.aihero.dev/skills-grill-me).
+
+A pesquisa foi feita em 2026-12-23, em vídeos e textos dele, e conferida em
+2026-12-25 com a página e com o texto atual da `grilling`, que é o motor da
+`grill-me`. As ideias estão em
 paráfrase, com o minuto. As transcrições são as automáticas do YouTube, e nem
 todos os vídeos foram vistos inteiros.
 
@@ -23,13 +27,22 @@ todos os vídeos foram vistos inteiros.
 | O que é pequeno e fácil de desfazer se alinha depois de feito. | The Pragmatic Engineer, 1:12:56 a 1:14:42 |
 | Quando a resposta está com outra pessoa, as perguntas viram documento. | [versão 1.2](https://www.youtube.com/watch?v=gaDdrDdczO4&t=246s), 9:05 a 9:48 |
 
+## A lógica que se mantém
+
+- A ideia é uma árvore, em que cada decisão abre outras.
+- Só se pergunta o que já dá para responder com o que foi decidido até ali.
+- Toda pergunta leva uma posição do modelo.
+- Fato o modelo pesquisa. Decisão é da pessoa.
+- Termina quando todos os ramos foram visitados, nada ficou suposto em silêncio e a pessoa confirmou.
+- Antes da confirmação, nenhum trabalho começa.
+
 ## O que mudou aqui
 
 | Lá | Aqui |
 |---|---|
 | planejamento de software | marketing, marca, texto e decisão de negócio |
 | resposta recomendada em toda pergunta | só nas de decisão. Nas de descoberta entra uma leitura que pode estar errada, porque resposta pronta fecha a memória de quem responde |
-| perguntas em rodadas | uma por vez. As fáceis do fim o modelo decide e lista de uma vez |
+| perguntas em rodadas, com uma por vez como opção | uma por vez, com rodada como opção. As escolhas pequenas do fim o modelo junta e lista |
 | entrevistador adversário | parceiro curioso: a insistência fica, o confronto sai |
 | glossário do código | palavras combinadas |
 | guarda termos e decisões, ou nada | guarda a conversa, se a pessoa quiser, e entrega um pedido pronto |
