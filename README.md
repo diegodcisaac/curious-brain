@@ -1,3 +1,5 @@
+![curious-brain](assets/banner.png)
+
 # Curious Brain
 
 **Conversa sobre a ideia, uma pergunta por vez, até vocês dois estarem falando da mesma coisa.**
