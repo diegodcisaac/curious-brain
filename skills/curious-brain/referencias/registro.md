@@ -9,7 +9,8 @@ meio de um trabalho.
 - **Com as palavras dele.** A resposta entra literal. Se for longa, a parte que importa entra literal e o resto em resumo, dito como resumo.
 - **A leitura fica separada.** O que o modelo entendeu vai em campo próprio, para o usuário poder dizer que não foi isso.
 - **Um arquivo por conversa.** Conversa retomada no mesmo dia continua no mesmo arquivo. Em outro dia, arquivo novo, apontando para o anterior.
-- **O registro acontece em silêncio.** No chat fica só a conversa. O caminho do arquivo aparece no fechamento.
+- **A pessoa sabe que existe.** O lugar do arquivo é dito uma vez, no começo, e de novo no fechamento. No meio, o chat fica só com a conversa. Se ela não quiser arquivo, não gravar.
+- **Dado sensível fica de fora.** Nome de cliente final, saúde, documento e senha não entram, mesmo quando aparecem na fala. Trocar por uma descrição.
 
 Pergunta avulsa, no meio de outro trabalho, não abre arquivo. De três perguntas
 em diante, já é conversa e ganha arquivo próprio.
@@ -33,9 +34,16 @@ anterior: <arquivo da conversa anterior, se houver>
 **O que ficou decidido.** <com as palavras do usuário>
 **Palavras combinadas.** <o termo e o sentido dele neste trabalho>
 **O que o modelo decidiu.** <as escolhas fáceis, listadas de uma vez, para o usuário mudar o que quiser>
-**O que é hipótese.** <cada uma, com o que a derrubaria>
+**O que é suposição.** <cada uma, com o que a derrubaria>
 **O que ficou em aberto.** <a pergunta, e com quem está a resposta: usuário, cliente ou pesquisa>
+**Pedido pronto.** <um parágrafo que dá para colar em outra conversa>
 **Próximo passo.** <uma linha>
+
+## Os ramos da ideia
+
+| Ramo | Quando abriu | Como ficou |
+| --- | --- | --- |
+| <a decisão> | <no pedido, ou depois de qual resposta> | <resolvido, aberto ou deixado de lado> |
 
 ## A conversa
 

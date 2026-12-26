@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Conversa com você até o entendimento comum de um trabalho de estratégia ou marketing: uma pergunta por vez, com contexto, e tudo registrado.",
-    "version": "0.1.0"
+    "description": "Converse com a IA sobre uma ideia, uma pergunta por vez, até ela ficar clara. No fim, você sai com um resumo e um pedido pronto.",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "curious-brain",
       "source": "./",
-      "description": "Conversa com você até o entendimento comum de um trabalho de estratégia ou marketing: uma pergunta por vez, com contexto, e tudo registrado.",
-      "version": "0.1.0",
+      "description": "Converse com a IA sobre uma ideia, uma pergunta por vez, até ela ficar clara. No fim, você sai com um resumo e um pedido pronto.",
+      "version": "0.2.0",
       "author": {
         "name": "Diego Isaac"
       },

@@ -4,8 +4,8 @@
 
 **De quem é:** Matt Pocock, nas skills `grill-me` e `grilling` ([mattpocock/skills](https://github.com/mattpocock/skills), licença MIT, Copyright (c) 2026 Matt Pocock).
 **O que é dele:** entrevistar até o entendimento comum, seguir a árvore de decisões pelo que já dá para responder, separar fato de decisão, recomendar a resposta e só agir depois da confirmação. O questionário para outra pessoa vem da skill `to-questionnaire`.
-**O que é formulação desta skill:** a pergunta de descoberta com leitura arriscada, o registro da conversa, os roteiros por tipo de trabalho e a passagem pelos quatro campos.
-**A pesquisa:** as falas do autor, com o minuto de cada uma, estão em [origem.md](skills/curious-brain/referencias/origem.md).
+**O que é formulação desta skill:** a pergunta de descoberta com leitura arriscada, o registro da conversa, o pedido pronto, os roteiros por tipo de trabalho e a passagem pelos quatro campos.
+**A pesquisa:** as ideias dele, em paráfrase e com o minuto, estão em [origem.md](skills/curious-brain/referencias/origem.md).
 
 ## Four Points
 

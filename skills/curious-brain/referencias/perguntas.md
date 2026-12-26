@@ -25,6 +25,9 @@ Três partes curtas, na mesma mensagem:
 Um parágrafo curto e a pergunta. Dois parágrafos quando há um dado que muda a
 leitura. Acima disso, está virando relatório.
 
+Palavras do dia a dia. Se a pessoa não usa termo de marketing, a pergunta também
+não usa.
+
 ## Um exemplo
 
 O caso é inventado: uma rede de farmácias quer campanha para o programa de
@@ -48,6 +51,11 @@ Vamos por aí?"
 O exemplo supõe que o usuário já contou que visitou as lojas. Sem saber, a pergunta
 abre a porta: "você já esteve em alguma dessas lojas, ou ouviu alguém contar?"
 
+**Sem briefing, com o dono do negócio:** "Você disse que quer mostrar mais a
+floricultura. Meu palpite é que as pessoas guardam a história de quem mandou a
+flor mais do que a flor. Qual foi o último pedido que você contou para alguém em
+casa?"
+
 ## O que faz uma pergunta render
 
 - **Pede cena, e não conceito.** "Como foi quando..." rende mais que "qual é o...".
@@ -63,7 +71,7 @@ abre a porta: "você já esteve em alguma dessas lojas, ou ouviu alguém contar?
 | dizer que falta matéria e parar | arriscar uma leitura com o que há e perguntar o que ela erra |
 | pedir o que está no briefing ou nos arquivos | ler, citar e perguntar o que está por trás |
 | perguntar enquanto a busca ainda corre | esperar a busca: ela costuma responder ou mudar a pergunta |
-| lista de perguntas de uma vez | mandar a mais importante e guardar as outras no registro |
+| lista de perguntas de uma vez | mandar a que destrava mais e guardar as outras. Rodada só quando a pessoa pede |
 | listar os riscos da ideia | escolher o que mais importa e dizer como o contornaria |
 | perguntar detalhe de execução | decidir, registrar e avisar em uma linha |
 
@@ -82,7 +90,7 @@ que mudaria se for outra coisa.
 
 - **Rica:** seguir o detalhe mais vivo dela, e não o próximo item.
 - **Curta:** trazer mais contexto e perguntar de outro ângulo, uma vez. Depois, mudar de assunto.
-- **"Não sei":** é resposta. Dizer como descobrir, ou arriscar um palpite para ele reagir, e seguir.
+- **"Não sei":** é resposta. Dizer como descobrir, ou oferecer dois palpites bem diferentes para ele reagir, e seguir.
 - **Correção:** entra no registro com as palavras dele e muda a leitura seguinte.
 - **Contradição com algo dito antes:** mostrar as duas falas, sem cobrança, e perguntar o que mudou no meio.
 - **Um "sim" atrás do outro:** o plano está virando do modelo. A próxima pede uma cena, ou é hora de fechar.
@@ -93,4 +101,5 @@ que mudaria se for outra coisa.
 - Dava para achar isso sozinho? Então procurar.
 - A resposta muda o trabalho? Se não muda, decidir e avisar.
 - Tem contexto e uma posição?
+- Dá para responder agora, ou depende de algo que ainda está aberto?
 - É uma pergunta só, e dá vontade de responder?
