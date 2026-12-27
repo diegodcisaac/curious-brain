@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Curious Brain and the line: A talk with your AI, one question at a time, until the idea gets clear. On the right, Chocolat the bear at work">
+</picture>
+
 # Curious Brain
 
 **Have a loose idea? Talk it through with your AI, one question at a time, until it gets clear.**
@@ -7,6 +12,8 @@
 > **Language note.** The skill and its examples are written in Brazilian Portuguese.
 
 ## What it does
+
+![Chocolat wears the scarf she knitted from the tangled yarn](assets/chocolat-cena.jpg)
 
 The AI reads what already exists, looks up the facts and asks what only you know. Each question comes with some context and a guess that may be wrong, so you can correct it. Each answer opens the next question, until nothing important is left assumed. You leave with a summary and a ready-to-paste request to start the work.
 
@@ -31,4 +38,4 @@ In the Claude app, compress the `skills/curious-brain` folder and upload it. See
 
 ## Credits and license
 
-The method comes from Matt Pocock's [`grill-me`](https://www.aihero.dev/skills-grill-me). Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+The method comes from Matt Pocock's [`grill-me`](https://www.aihero.dev/skills-grill-me). Details in [CREDITOS.md](CREDITOS.md) (in Portuguese). Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE).
