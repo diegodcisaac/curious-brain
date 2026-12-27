@@ -1,4 +1,7 @@
-![curious-brain](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Curious Brain e a frase: Uma conversa com a IA, com uma pergunta por vez, até a ideia ficar clara. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Curious Brain
 
@@ -31,6 +34,8 @@ Copie um destes e complete com o seu assunto:
 Responda do jeito que sair. Vale história, palpite e "não sei". Discorde à vontade, porque é aí que a ideia melhora. Se quiser ir mais rápido, peça as perguntas em rodada. Para parar, diga "chega".
 
 ## O que você recebe
+
+![Chocolat veste o cachecol que tricotou com o novelo que estava embaraçado](assets/chocolat-cena.jpg)
 
 1. O que ficou decidido, com as suas palavras.
 2. O que a IA supôs, para você corrigir.
@@ -77,7 +82,9 @@ O método vem da [`grill-me`](https://www.aihero.dev/skills-grill-me), de Matt P
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
