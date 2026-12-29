@@ -56,7 +56,7 @@ When the AI can write files, the conversation is also saved. The AI tells you th
 
 ### In the Claude app, without a terminal
 
-1. On this page, click **Code**, then **Download ZIP**. Unzip the file.
+1. On the [main page of the repository](https://github.com/diegodcisaac/curious-brain), click **Code**, then **Download ZIP**. Unzip the file.
 2. Open the `skills` folder and compress the `curious-brain` folder inside it.
 3. In Claude, open **Plugins**, click **Add**, then **Upload plugin**, and send the compressed file. If the menu shows **Customize**, go to Skills, click **+**, then **Create skill** and **Upload a skill**.
 4. Start a conversation and describe the idea.
