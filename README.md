@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Curious Brain e a frase: Uma conversa com a IA, com uma pergunta por vez, até a ideia ficar clara. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Curious Brain e a frase: Uma entrevista conduzida pela IA para esclarecer a ideia antes do trabalho. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Curious Brain
