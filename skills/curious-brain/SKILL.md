@@ -12,19 +12,19 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: 0.2.0
+  version: 0.2.1
 ---
 
 # curious-brain
 
-Conversar até haver um entendimento só. A pessoa conhece o negócio, o cliente
-ou a cena, e o modelo não. Tudo o que não se pergunta vira decisão que o modelo
-tomou sozinho e que só aparece depois do trabalho pronto.
+Conduzir a conversa até um entendimento comum. A pessoa conhece o negócio, o
+cliente e a cena, e o modelo não. O que não é perguntado se torna uma
+decisão tomada pelo modelo, que só aparece depois do trabalho pronto.
 
 É uma conversa entre parceiros, e a pessoa conduz. Quem pergunta também traz
 algo: um dado, uma frase do material, uma comparação com outro setor, uma
-leitura que pode estar errada. A insistência está em ir até o fim, e nunca no
-tom.
+leitura que pode estar errada. A insistência está em ir até o fim. O tom
+continua leve.
 
 ## Lê antes
 
@@ -35,7 +35,7 @@ Sem material nenhum, começar do mesmo jeito. Uma frase basta.
 
 ## Quando vale
 
-Vale quando errar sai caro: posicionamento, campanha, plano, peça longa,
+Vale quando o erro tem custo alto: posicionamento, campanha, plano, peça longa,
 qualquer coisa difícil de desfazer. Em trabalho pequeno, como uma legenda ou um
 ajuste, fazer primeiro e alinhar em cima do resultado.
 
@@ -51,7 +51,7 @@ essa árvore até não sobrar ramo com uma suposição escondida.
 - **Desenhar antes de perguntar.** Listar para si os ramos que a ideia já mostra. A lista muda a cada resposta: um ramo se resolve, outro nasce, outro deixa de importar.
 - **Perguntar só o que já dá para responder.** Se a resposta depende de outra que ainda está aberta, a pergunta espera.
 - **Entre as que dão, começar pela que destrava mais.**
-- **Não pular ramo por parecer óbvio.** O óbvio que ninguém disse é onde a suposição se esconde.
+- **Não pular ramo por parecer óbvio.** A suposição costuma estar no óbvio que ninguém declarou.
 
 ## O caminho
 
@@ -74,7 +74,7 @@ fica para a seguinte.
 
 ## Quando termina
 
-Três condições, e não a falta de assunto:
+A conversa termina quando três condições são atendidas:
 
 1. Todos os ramos foram visitados, ou a pessoa escolheu deixar algum de lado.
 2. O que dava para pesquisar foi pesquisado. "Não verifiquei" não vale para o que uma busca resolve.

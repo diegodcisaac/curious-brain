@@ -7,7 +7,7 @@ status: resumo aprovado pela usuária em 25/12
 
 # Conversa: Instagram da floricultura
 
-Caso inventado. A floricultura, a dona e as falas são fictícias. Este exemplo
+Caso fictício. A floricultura, a dona e as falas foram criadas para o exemplo. Este exemplo
 mostra alguém que chegou só com uma ideia, sem briefing.
 
 ## Síntese

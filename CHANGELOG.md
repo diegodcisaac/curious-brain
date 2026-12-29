@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.2.1
+
+- Revisão de linguagem na documentação e nas instruções da skill. O método e os critérios não mudaram.
+
 ## 0.2.0
 
 - A conversa termina com um resumo e um pedido pronto para colar em outra conversa.

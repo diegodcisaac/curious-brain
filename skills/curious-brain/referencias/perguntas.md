@@ -6,7 +6,7 @@ vencem o que está aqui.
 ## Descoberta e decisão
 
 **De descoberta.** Busca o que só o usuário tem: o que viu, ouviu, sabe ou sente.
-É aberta e pede uma cena. Traz uma leitura arriscada, e não uma resposta pronta.
+É aberta e pede uma cena. Traz uma leitura arriscada em vez de uma resposta pronta.
 
 **De decisão.** Há uma escolha a fazer. Traz a resposta que o modelo
 recomendaria, com o motivo em uma frase, escrita de modo que "sim" a aceite.
@@ -30,7 +30,7 @@ não usa.
 
 ## Um exemplo
 
-O caso é inventado: uma rede de farmácias quer campanha para o programa de
+O caso é fictício: uma rede de farmácias quer campanha para o programa de
 fidelidade.
 
 - **Trava:** "Qual é a evidência de que o cliente se importa com fidelidade?"
@@ -58,10 +58,10 @@ casa?"
 
 ## O que faz uma pergunta render
 
-- **Pede cena, e não conceito.** "Como foi quando..." rende mais que "qual é o...".
+- **Pede uma cena.** "Como foi quando..." rende mais que "qual é o...".
 - **Mostra o que muda.** Quando não é evidente, dizer em meia linha o que a resposta decide.
 - **Traz uma ideia de fora.** O modelo leu muito sobre muitos setores, e é daí que sai a sugestão que ninguém pediu. Uma comparação inesperada abre mais que outra pergunta sobre o mesmo.
-- **Aceita resposta torta.** Dá para responder com uma história, um palpite ou um "não sei".
+- **Aceita resposta imperfeita.** Dá para responder com uma história, um palpite ou um "não sei".
 
 ## O que evitar
 
@@ -88,7 +88,7 @@ que mudaria se for outra coisa.
 
 ## O que fazer com a resposta
 
-- **Rica:** seguir o detalhe mais vivo dela, e não o próximo item.
+- **Rica:** seguir o detalhe mais vivo dela antes do próximo item.
 - **Curta:** trazer mais contexto e perguntar de outro ângulo, uma vez. Depois, mudar de assunto.
 - **"Não sei":** é resposta. Dizer como descobrir, ou oferecer dois palpites bem diferentes para ele reagir, e seguir.
 - **Correção:** entra no registro com as palavras dele e muda a leitura seguinte.

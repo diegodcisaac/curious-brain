@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Converse com a IA sobre uma ideia, uma pergunta por vez, até ela ficar clara. No fim, você sai com um resumo e um pedido pronto.",
-    "version": "0.2.0"
+    "description": "Esclareça uma ideia antes de começar o trabalho, em uma entrevista conduzida pela IA com uma pergunta por vez. Ao final, você recebe um resumo e um pedido pronto.",
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "curious-brain",
       "source": "./",
-      "description": "Converse com a IA sobre uma ideia, uma pergunta por vez, até ela ficar clara. No fim, você sai com um resumo e um pedido pronto.",
-      "version": "0.2.0",
+      "description": "Esclareça uma ideia antes de começar o trabalho, em uma entrevista conduzida pela IA com uma pergunta por vez. Ao final, você recebe um resumo e um pedido pronto.",
+      "version": "0.2.1",
       "author": {
         "name": "Diego Isaac"
       },

@@ -7,7 +7,7 @@ status: síntese aprovada pelo usuário em 23/12
 
 # Conversa: programa de fidelidade
 
-Caso inventado. A rede de farmácias, as falas e os fatos são fictícios.
+O caso é fictício, assim como a rede de farmácias, as falas e os fatos.
 
 ## Síntese
 
